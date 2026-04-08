@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://dr-kenza-ouazzani-touhami.webxmed.ma/sitemap.xml
